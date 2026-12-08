@@ -1,0 +1,32 @@
+body{
+    font-family: Charm;
+    font-size: large;
+    font-weight: 100;
+    color: rgb(49, 40, 29);
+    text-align: center;
+    background-color: rgb(224, 151, 253);
+    border: dotted rgb(206, 99, 255);
+    
+    }
+    .name {
+    font-weight: bolder;
+    font-size: large;
+    font-family: Charm;
+    color: rgb(250, 105, 255);
+    }
+    #name{
+    font-weight: bolder;
+    font-size: large;
+    font-family: Maitree;
+    font-size: 220%;
+    border: double rgb(100, 255, 221);
+    color: rgb(214, 152, 255);
+    }
+    .profile-img {
+        width: 200px;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 3px solid rgb(255, 131, 228);
+        margin: 10px 0 10px 100px;
+        }
